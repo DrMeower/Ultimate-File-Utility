@@ -20,5 +20,9 @@ This is a passion project and experimentation, optimization is not a priority at
    - Will rework this tool to not search just based on name, but on actual file properties.
   
 
+**Planned**
+- Gradually rewrite non clearly written code.
+- Release a Linux Port.  
+
 
 ⚠️ This is a very early build and passion project. Things are bound to not work and/or break. Every issue will be addressed with later releases.
