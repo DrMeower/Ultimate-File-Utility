@@ -1,5 +1,5 @@
 # Ultimate-File-Utility
-An experimental file management tool, with multiple use cases.
+An experimental file management tool, with four built in tools for file management, archiving and backup.
 
 This is a passion project and experimentation, optimization is not a priority at this stage.
 
