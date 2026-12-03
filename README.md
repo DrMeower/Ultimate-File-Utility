@@ -9,7 +9,6 @@ This is a passion project and experimentation, optimization is not a priority at
 
 2. Download Folder Sorter:
    This utility can be used for any folder, it just assumes the Downloads folder on Windows by default. The tool sorts automatically by 5 groups criteria. It sorts PDF files, .txt files, .zip archives, and .jpg and. png picture formats. Each file type goes to their respective folder with the file type as the folder name.
-   - High possibility of folder creation to malfunction during sorting. Issue will be resolved in later releases.
 
 3. Custom Pattern Sorting:
    This utility can sort files by user provided input, and/or patterns, with or without wildcards. It starts from a target folder, and moves the selected items to a destination folder.
