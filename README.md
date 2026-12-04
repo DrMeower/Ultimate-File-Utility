@@ -10,7 +10,6 @@ An experimental file management tool, with four built in tools for file manageme
 
 3. Custom Pattern Sorting:
    This utility can sort files by user provided input, and/or patterns, with or without wildcards. It starts from a target folder, and moves the selected items to a destination folder.
-   - Needs rework due to very low flexibility.
   
 4. Duplicate File Scanner:
    This tool scans for duplicate files by name in two different folders at a time. By itself, it just reports back to the user any and all duplicate files found.
