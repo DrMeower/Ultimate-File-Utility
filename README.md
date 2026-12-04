@@ -1,7 +1,5 @@
 # Ultimate-File-Utility
-An experimental file management tool, with four built in tools for file management, archiving and backup.
-
-This is a passion project and experimentation, optimization is not a priority at this stage.
+An experimental file management tool, with four built in tools for file management, archiving and backup. This project's purpose is to automate repetitive tasks and decrease time needed for basic file management.
 
 **Key Functions:**
 1. Basic Backup:
@@ -20,8 +18,9 @@ This is a passion project and experimentation, optimization is not a priority at
   
 
 **Planned**
-- Gradually rewrite non clearly written code.
-- Release a Linux Port.  
+- Gradually rewrite non cleanly written code.
+- Release a Linux Port.
+- Expand the tool's capabilities.
 
 
 ⚠️ This is a very early build and passion project. Things are bound to not work and/or break. Every issue will be addressed with later releases.
