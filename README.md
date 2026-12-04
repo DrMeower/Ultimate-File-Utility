@@ -6,7 +6,7 @@ An experimental file management tool, with four built in tools for file manageme
   Select a target and destination folder. The backup is given the timestamp of the exact execution. It does NOT zip the backed up directory.
 
 2. Download Folder Sorter:
-   This utility can be used for any folder, it just assumes the Downloads folder on Windows by default. The tool sorts automatically by 5 groups criteria. It sorts PDF files, .txt files, .zip archives, and .jpg and. png picture formats. Each file type goes to their respective folder with the file type as the folder name.
+   This utility can be used for any folder, it just assumes the Downloads folder on Windows by default. The tool sorts automatically by some preset file format criteria. It sorts PDF files, .txt files, .zip archives, .jpeg, .jpg and. png picture formats. Each file type goes to their respective folder with the file type as the folder name.
 
 3. Custom Pattern Sorting:
    This utility can sort files by user provided input, and/or patterns, with or without wildcards. It starts from a target folder, and moves the selected items to a destination folder.
