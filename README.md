@@ -3,7 +3,7 @@ An experimental file management tool, with four built in tools for file manageme
 
 **Key Functions:**
 1. Basic Backup:
-  Select a target and destination folder. The backup is given the timestamp of the exact execution. It does NOT zip the backed up directory.
+  Select a target and destination folder. The backup is given the timestamp of the exact execution. Compression is supported.
 
 2. Download Folder Sorter:
    This utility can be used for any folder, it just assumes the Downloads folder on Windows by default. The tool sorts automatically by some preset file format criteria. It sorts PDF files, .txt files, .zip archives, .jpeg, .jpg and. png picture formats. Each file type goes to their respective folder with the file type as the folder name.
